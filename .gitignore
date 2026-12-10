@@ -1,0 +1,14 @@
+# Data files are downloaded from the official source and are not versioned.
+data/raw/
+data/processed/
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
